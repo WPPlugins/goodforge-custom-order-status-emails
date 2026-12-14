@@ -1,0 +1,946 @@
+# Copyright (C) 2026 GoodForge
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-14T09:19:54+00:00\n"
+"Project-Id-Version: GoodForge Custom Order Status and Emails for WooCommerce 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/goodforge-custom-order-status-emails\n"
+"X-Domain: goodforge-custom-order-status-emails\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: goodforge-custom-order-status-emails.php:3
+msgid "GoodForge Custom Order Status and Emails for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: goodforge-custom-order-status-emails.php:4
+msgid "https://plugins.aj-ua.com/custom-order-status-emails/"
+msgstr ""
+
+#. Description of the plugin
+#: goodforge-custom-order-status-emails.php:5
+msgid "Create custom WooCommerce order statuses with colors, customer emails and automatic transitions. HPOS-ready, no code, no nags."
+msgstr ""
+
+#. Author of the plugin
+#: goodforge-custom-order-status-emails.php:10
+msgid "GoodForge"
+msgstr ""
+
+#. Author URI of the plugin
+#: goodforge-custom-order-status-emails.php:11
+msgid "https://plugins.aj-ua.com/"
+msgstr ""
+
+#. translators: 1: Required PHP version, 2: Installed PHP version.
+#: goodforge-custom-order-status-emails.php:49
+#, php-format
+msgid "GoodForge Custom Order Status and Emails for WooCommerce is not running: it requires PHP %1$s or later, and this site runs PHP %2$s."
+msgstr ""
+
+#: goodforge-custom-order-status-emails.php:71
+msgid "GoodForge Custom Order Status and Emails for WooCommerce is not running: its dependencies are missing. Run \"composer install\" in the plugin folder."
+msgstr ""
+
+#: src/Internal/Admin/SettingsPage.php:49
+#: src/Internal/Admin/SettingsPage.php:56
+msgid "Order Statuses"
+msgstr ""
+
+#. translators: %s: order status label.
+#: src/Internal/Emails/AdminStatusEmail.php:46
+#, php-format
+msgid "Order status: %s (admin)"
+msgstr ""
+
+#. translators: %s: order status label.
+#: src/Internal/Emails/AdminStatusEmail.php:54
+#, php-format
+msgid "Sent to the chosen recipients when an order moves to the \"%s\" status."
+msgstr ""
+
+#: src/Internal/Emails/AdminStatusEmail.php:63
+msgid "[{site_title}]: Order #{order_number} is now {status_label}"
+msgstr ""
+
+#: src/Internal/Emails/AdminStatusEmail.php:72
+msgid "Order #{order_number}: {status_label}"
+msgstr ""
+
+#: src/Internal/Emails/AdminStatusEmail.php:88
+msgid "Recipient(s)"
+msgstr ""
+
+#. translators: %s: site admin email address.
+#: src/Internal/Emails/AdminStatusEmail.php:92
+#, php-format
+msgid "Enter recipients (comma separated) for this email. Defaults to %s."
+msgstr ""
+
+#. translators: %s: order status label.
+#: src/Internal/Emails/CustomerStatusEmail.php:31
+#, php-format
+msgid "Order status: %s (customer)"
+msgstr ""
+
+#. translators: %s: order status label.
+#: src/Internal/Emails/CustomerStatusEmail.php:39
+#, php-format
+msgid "Sent to the customer when an order moves to the \"%s\" status."
+msgstr ""
+
+#: src/Internal/Emails/CustomerStatusEmail.php:60
+msgid "[{site_title}]: Your order #{order_number} is now {status_label}"
+msgstr ""
+
+#: src/Internal/Emails/CustomerStatusEmail.php:69
+msgid "Your order is now {status_label}"
+msgstr ""
+
+#: src/Internal/Emails/CustomerStatusEmail.php:78
+msgid "If you have any questions about your order, contact us at {store_email}."
+msgstr ""
+
+#. translators: %s: email subject.
+#: src/Internal/Emails/StatusEmail.php:144
+#, php-format
+msgid "[Test] %s"
+msgstr ""
+
+#: src/Internal/Emails/TestEmailSender.php:45
+msgid "This status email is not registered with WooCommerce."
+msgstr ""
+
+#: src/Internal/Emails/TestEmailSender.php:52
+msgid "The test email could not be sent. Check the site's email settings."
+msgstr ""
+
+#: src/Internal/Emails/TestEmailSender.php:120
+msgid "Sample"
+msgstr ""
+
+#: src/Internal/Emails/TestEmailSender.php:121
+msgid "Customer"
+msgstr ""
+
+#: src/Internal/Emails/TestEmailSender.php:134
+msgid "Sample product"
+msgstr ""
+
+#. translators: %s: order status label.
+#: src/Internal/OrderList/BulkActions.php:65
+#, php-format
+msgid "Change status to %s"
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:106
+msgid "Every status slug, in the new order."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:126
+#: src/Internal/Rest/TestEmailController.php:75
+msgid "Unprefixed status slug."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:148
+msgid "Status the orders move to before the status is deleted, without the wc- prefix. Needed when orders use the status."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:252
+msgid "A status slug can't be changed after the status is created."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:316
+msgid "Choose another existing status that isn't being deleted for the orders."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:329
+msgid "This status is still used by orders. Move those orders to another status first."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:401
+msgid "The new order must list every status exactly once. Reload the page and try again."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:443
+msgid "Unique slug without the wc- prefix, at most 17 characters. Can't be changed after creation."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:444
+msgid "Label shown in the admin and to customers."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:445
+msgid "Badge background color as #rrggbb."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:446
+msgid "Icon name."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:447
+msgid "Whether WooCommerce treats orders with this status as paid."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:448
+msgid "While the status is being deleted: the status its orders move to. Null otherwise."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:449
+msgid "Status orders move to automatically, without the wc- prefix. Null for no automatic transition."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:450
+msgid "Days an order stays in this status before it moves automatically, 1-365. Null for no automatic transition."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:544
+msgid "This status is being deleted. Its orders are moving to another status in the background."
+msgstr ""
+
+#: src/Internal/Rest/StatusesController.php:585
+#: src/Internal/Rest/TestEmailController.php:110
+msgid "Status not found."
+msgstr ""
+
+#: src/Internal/Rest/TestEmailController.php:85
+msgid "Which email to send: the customer email or the admin email."
+msgstr ""
+
+#: src/Internal/Rest/TestEmailController.php:117
+msgid "Your user account has no valid email address to send the test email to."
+msgstr ""
+
+#: src/Internal/Settings/SettingsStore.php:34
+msgid "Keep the plugin's data when the plugin is deleted."
+msgstr ""
+
+#. translators: 1: label of the deleted status, 2: label of the status the order moved to.
+#: src/Internal/Statuses/ReassignOrdersJob.php:192
+#, php-format
+msgid "Status \"%1$s\" was deleted, so the order moved to \"%2$s\"."
+msgstr ""
+
+#. translators: %s: status slug.
+#: src/Internal/Statuses/StatusStore.php:242
+#, php-format
+msgid "The status slug \"%s\" is used more than once."
+msgstr ""
+
+#. translators: %s: status slug.
+#: src/Internal/Statuses/StatusStore.php:251
+#, php-format
+msgid "The status slug \"%s\" is already used by WooCommerce or another plugin."
+msgstr ""
+
+#: src/Internal/Statuses/StatusStore.php:301
+msgid "An automatic transition needs both a target status and a number of days."
+msgstr ""
+
+#: src/Internal/Statuses/StatusStore.php:314
+msgid "A status can't move orders to itself."
+msgstr ""
+
+#. translators: %s: status slug.
+#: src/Internal/Statuses/StatusStore.php:325
+#, php-format
+msgid "Orders can't move to \"%s\": no order status has that slug."
+msgstr ""
+
+#: src/Internal/Timeline/TimelineMetaBox.php:87
+msgid "Status timeline"
+msgstr ""
+
+#: src/Internal/Timeline/TimelineMetaBox.php:121
+msgid "No status changes recorded yet. Changes are recorded from the moment the plugin is active."
+msgstr ""
+
+#. translators: 1: previous order status, 2: new order status.
+#: src/Internal/Timeline/TimelineMetaBox.php:156
+#, php-format
+msgid "Changed from %1$s to %2$s"
+msgstr ""
+
+#. translators: 1: date, 2: time.
+#: src/Internal/Timeline/TimelineMetaBox.php:170
+#, php-format
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: src/Internal/Timeline/TimelineMetaBox.php:205
+msgid "Automatic change"
+msgstr ""
+
+#: src/Internal/Timeline/TimelineMetaBox.php:209
+msgid "Moved when a status was deleted"
+msgstr ""
+
+#: src/Internal/Timeline/TimelineMetaBox.php:215
+msgid "Deleted user"
+msgstr ""
+
+#: src/Internal/Timeline/TimelineMetaBox.php:218
+msgid "System or customer"
+msgstr ""
+
+#. translators: 1: number of days, 2: label of the previous status.
+#: src/Internal/Transitions/TransitionRunner.php:115
+#, php-format
+msgid "Status changed automatically after %1$d day in \"%2$s\"."
+msgid_plural "Status changed automatically after %1$d days in \"%2$s\"."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Internal/WooCommerce/SystemStatusRows.php:43
+msgid "Custom statuses"
+msgstr ""
+
+#: src/Internal/WooCommerce/SystemStatusRows.php:44
+msgid "Custom status slugs"
+msgstr ""
+
+#: src/Internal/WooCommerce/SystemStatusRows.php:45
+msgid "Auto transition rules"
+msgstr ""
+
+#: src/Internal/WooCommerce/SystemStatusRows.php:46
+msgid "Statuses being deleted"
+msgstr ""
+
+#: src/Internal/WooCommerce/SystemStatusRows.php:47
+msgid "Keep data on uninstall"
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/goodforge-cose-status-email.php:33
+#: templates/emails/plain/goodforge-cose-status-email.php:31
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#. translators: 1: order number, 2: customer name, 3: order status label.
+#: templates/emails/goodforge-cose-status-email.php:38
+#: templates/emails/plain/goodforge-cose-status-email.php:36
+#, php-format
+msgid "Order #%1$s from %2$s is now %3$s."
+msgstr ""
+
+#. translators: 1: order number, 2: order status label.
+#: templates/emails/goodforge-cose-status-email.php:41
+#: templates/emails/plain/goodforge-cose-status-email.php:39
+#, php-format
+msgid "Your order #%1$s is now %2$s."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: vendor-prefixed/goodforge/foundation/src/Admin/ReviewRequest.php:113
+#, php-format
+msgid "Enjoying %s? A short review on WordPress.org helps other store owners find it."
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/Admin/ReviewRequest.php:133
+msgid "Leave a review"
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/Admin/ReviewRequest.php:134
+msgid "Maybe later"
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/Admin/ReviewRequest.php:135
+msgid "Don't ask again"
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/Admin/ReviewRequest.php:147
+#: vendor-prefixed/goodforge/foundation/src/Rest/RestController.php:75
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/Admin/ReviewRequest.php:155
+msgid "The link you followed has expired. Please try again."
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/Admin/ReviewRequest.php:166
+msgid "Unknown answer."
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Required plugin version.
+#: vendor-prefixed/goodforge/foundation/src/Requirements/PluginRequirement.php:49
+#, php-format
+msgid "%1$s %2$s or later must be installed and active."
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Required plugin version, 3: Installed plugin version.
+#: vendor-prefixed/goodforge/foundation/src/Requirements/PluginRequirement.php:57
+#, php-format
+msgid "%1$s %2$s or later is required. This site runs %1$s %3$s."
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: vendor-prefixed/goodforge/foundation/src/Requirements/RequirementsNotice.php:59
+#, php-format
+msgid "%s is not running because this site does not meet its requirements:"
+msgstr ""
+
+#. translators: 1: Required WordPress version, 2: Installed WordPress version.
+#: vendor-prefixed/goodforge/foundation/src/Requirements/WordPressRequirement.php:38
+#, php-format
+msgid "WordPress %1$s or later is required. This site runs WordPress %2$s."
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/WooCommerce/SystemStatus.php:58
+msgid "Version"
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/WooCommerce/SystemStatus.php:59
+msgid "Database version"
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/WooCommerce/SystemStatus.php:60
+msgid "First installed version"
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/WooCommerce/SystemStatus.php:65
+msgid "Migration error"
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/WooCommerce/SystemStatus.php:131
+msgid "Yes"
+msgstr ""
+
+#: vendor-prefixed/goodforge/foundation/src/WooCommerce/SystemStatus.php:131
+msgid "No"
+msgstr ""
+
+#: assets/admin/index.js:32
+#: build/admin.js:19
+msgid "Conditional rules by payment method, shipping method, product category or order total"
+msgstr ""
+
+#: assets/admin/index.js:36
+#: build/admin.js:19
+msgid "An order progress block for My Account and the thank-you page"
+msgstr ""
+
+#: assets/admin/index.js:40
+#: build/admin.js:19
+msgid "Webhook notifications per status"
+msgstr ""
+
+#: assets/admin/index.js:44
+#: build/admin.js:19
+msgid "Per-role permission to set each status"
+msgstr ""
+
+#: assets/admin/index.js:48
+#: build/admin.js:19
+msgid "Automatic order exports on a schedule or when an order enters a status"
+msgstr ""
+
+#: assets/admin/index.js:71
+#: build/admin.js:19
+msgid "Keep data when the plugin is deleted"
+msgstr ""
+
+#: assets/admin/index.js:75
+#: build/admin.js:19
+msgid "When this is on, deleting the plugin leaves its settings and data in the database."
+msgstr ""
+
+#: assets/admin/index.js:113
+#: build/admin.js:20
+msgid "Statuses"
+msgstr ""
+
+#: assets/admin/index.js:123
+#: build/admin.js:20
+msgid "Test emails"
+msgstr ""
+
+#. translators: %s: status label.
+#: assets/admin/index.js:129
+#: build/admin.js:21
+#, js-format
+msgid "Test emails of %s"
+msgstr ""
+
+#: assets/admin/index.js:154
+#: build/admin.js:21
+msgid "General"
+msgstr ""
+
+#: assets/admin/index.js:173
+#: build/admin.js:21
+msgid "Pro"
+msgstr ""
+
+#: assets/admin/index.js:176
+#: build/admin.js:21
+msgid "Rules, customer progress tracking, webhooks and automatic order exports."
+msgstr ""
+
+#: assets/admin/index.js:190
+#: build/admin.js:21
+msgid "Custom Order Status and Emails"
+msgstr ""
+
+#: assets/admin/statuses/DeleteStatusModal.js:82
+#: build/admin.js:1
+msgid "Delete status"
+msgstr ""
+
+#. translators: %s: status label.
+#: assets/admin/statuses/DeleteStatusModal.js:93
+#: build/admin.js:2
+#, js-format
+msgid "Delete the “%s” status? This can’t be undone."
+msgstr ""
+
+#. translators: %d: number of orders.
+#: assets/admin/statuses/DeleteStatusModal.js:104
+#: build/admin.js:3
+#, js-format
+msgid "%d order uses this status. Move it to:"
+msgid_plural "%d orders use this status. Move them to:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/admin/statuses/DeleteStatusModal.js:115
+#: assets/admin/statuses/StatusForm.js:621
+#: build/admin.js:3
+#: build/admin.js:8
+msgid "Select a status"
+msgstr ""
+
+#: assets/admin/statuses/DeleteStatusModal.js:125
+#: build/admin.js:3
+msgid "The orders move in the background without emails, and each gets an order note. The status is removed when they’re done."
+msgstr ""
+
+#: assets/admin/statuses/DeleteStatusModal.js:140
+#: assets/admin/statuses/StatusForm.js:675
+#: build/admin.js:3
+#: build/admin.js:8
+msgid "Cancel"
+msgstr ""
+
+#: assets/admin/statuses/DeleteStatusModal.js:152
+#: assets/admin/statuses/StatusesTab.js:247
+#: build/admin.js:3
+#: build/admin.js:14
+msgid "Delete"
+msgstr ""
+
+#: assets/admin/statuses/DeleteStatusModal.js:167
+#: build/admin.js:3
+msgid "Move orders and delete"
+msgstr ""
+
+#. translators: %s: icon name, for example "Calendar alt".
+#: assets/admin/statuses/IconPicker.js:53
+#: build/admin.js:4
+#, js-format
+msgid "Icon: %s"
+msgstr ""
+
+#. translators: 1: status label, 2: number of days.
+#: assets/admin/statuses/orderStatuses.js:64
+#: build/admin.js:9
+#, js-format
+msgid "→ %1$s after %2$d day"
+msgid_plural "→ %1$s after %2$d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: status label, 2: number of days.
+#: assets/admin/statuses/orderStatuses.js:75
+#: build/admin.js:10
+#, js-format
+msgid "Moves to %1$s after %2$d day"
+msgid_plural "Moves to %1$s after %2$d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/admin/statuses/StatusesTab.js:65
+#: build/admin.js:8
+msgid "Being deleted"
+msgstr ""
+
+#. translators: 1: status label, 2: new position, 3: number of statuses.
+#: assets/admin/statuses/StatusesTab.js:132
+#: build/admin.js:11
+#, js-format
+msgid "%1$s moved to position %2$d of %3$d."
+msgstr ""
+
+#: assets/admin/statuses/StatusesTab.js:211
+#: build/admin.js:11
+msgid "Edit"
+msgstr ""
+
+#. translators: %s: status label.
+#: assets/admin/statuses/StatusesTab.js:214
+#: build/admin.js:12
+#, js-format
+msgid "Edit %s"
+msgstr ""
+
+#. translators: %s: status label.
+#: assets/admin/statuses/StatusesTab.js:223
+#: build/admin.js:13
+#, js-format
+msgid "Move %s up"
+msgstr ""
+
+#. translators: %s: status label.
+#: assets/admin/statuses/StatusesTab.js:234
+#: build/admin.js:14
+#, js-format
+msgid "Move %s down"
+msgstr ""
+
+#. translators: %s: status label.
+#: assets/admin/statuses/StatusesTab.js:250
+#: build/admin.js:15
+#, js-format
+msgid "Delete %s"
+msgstr ""
+
+#: assets/admin/statuses/StatusesTab.js:278
+#: build/admin.js:15
+msgid "Order statuses"
+msgstr ""
+
+#: assets/admin/statuses/StatusesTab.js:290
+#: assets/admin/statuses/StatusForm.js:429
+#: assets/admin/statuses/StatusForm.js:689
+#: build/admin.js:4
+#: build/admin.js:8
+#: build/admin.js:15
+msgid "Add status"
+msgstr ""
+
+#: assets/admin/statuses/StatusesTab.js:299
+#: build/admin.js:15
+msgid "The statuses could not be loaded. Reload the page to try again."
+msgstr ""
+
+#: assets/admin/statuses/StatusesTab.js:308
+#: build/admin.js:15
+msgid "There are no custom statuses yet. Add one to use it on orders next to the WooCommerce statuses."
+msgstr ""
+
+#: assets/admin/statuses/StatusesTab.js:352
+#: build/admin.js:15
+msgid "Drag to reorder"
+msgstr ""
+
+#: assets/admin/statuses/StatusesTab.js:379
+#: assets/admin/statuses/StatusForm.js:582
+#: build/admin.js:8
+#: build/admin.js:15
+msgid "Counts as paid"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:52
+#: build/admin.js:4
+msgid "Gray"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:56
+#: build/admin.js:4
+msgid "Blue"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:60
+#: build/admin.js:4
+msgid "Teal"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:64
+#: build/admin.js:4
+msgid "Green"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:68
+#: build/admin.js:4
+msgid "Yellow"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:72
+#: build/admin.js:4
+msgid "Orange"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:76
+#: build/admin.js:4
+msgid "Red"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:80
+#: build/admin.js:4
+msgid "Purple"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:209
+#: build/admin.js:4
+msgid "Enter a label."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: assets/admin/statuses/StatusForm.js:216
+#: assets/admin/statuses/StatusForm.js:233
+#: build/admin.js:5
+#: build/admin.js:6
+#, js-format
+msgid "Use at most %d characters."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:226
+#: build/admin.js:5
+msgid "Enter a slug."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:240
+#: build/admin.js:6
+msgid "Use lowercase letters, numbers and single hyphens between words."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:245
+#: build/admin.js:6
+msgid "This slug is reserved by WooCommerce. Choose another one."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:250
+#: build/admin.js:6
+msgid "Another status already uses this slug."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:258
+#: build/admin.js:6
+msgid "Choose a color."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:266
+#: build/admin.js:6
+msgid "Choose the status orders move to."
+msgstr ""
+
+#. translators: %d: maximum number of days.
+#: assets/admin/statuses/StatusForm.js:280
+#: build/admin.js:7
+#, js-format
+msgid "Enter a whole number of days from 1 to %d."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:305
+#: build/admin.js:7
+msgid "The status could not be saved."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:430
+#: build/admin.js:4
+msgid "Edit status"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:450
+#: build/admin.js:7
+msgid "Preview"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:462
+#: build/admin.js:7
+msgid "Label"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:470
+#: build/admin.js:7
+msgid "Shown in the order list, on order screens and to customers."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:488
+#: assets/admin/statuses/StatusForm.js:520
+#: build/admin.js:7
+#: build/admin.js:8
+msgid "Slug"
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: assets/admin/statuses/StatusForm.js:501
+#: build/admin.js:8
+#, js-format
+msgid "Lowercase letters, numbers and hyphens, at most %d characters. It can’t be changed later."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:526
+#: build/admin.js:8
+msgid "The slug is stored on every order with this status, so it can’t be changed."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:545
+#: build/admin.js:8
+msgid "Color"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:571
+#: build/admin.js:8
+msgid "Icon"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:586
+#: build/admin.js:8
+msgid "WooCommerce treats orders with this status as paid, for example in sales reports and analytics."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:596
+#: build/admin.js:8
+msgid "Move orders automatically"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:600
+#: build/admin.js:8
+msgid "After a number of days in this status, orders move to another status. Its emails are sent as usual."
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:614
+#: build/admin.js:8
+msgid "To status"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:644
+#: build/admin.js:8
+msgid "After (days)"
+msgstr ""
+
+#: assets/admin/statuses/StatusForm.js:693
+#: build/admin.js:8
+msgid "Save status"
+msgstr ""
+
+#: assets/admin/statuses/TestEmailModal.js:21
+#: build/admin.js:17
+msgid "Customer email"
+msgstr ""
+
+#: assets/admin/statuses/TestEmailModal.js:28
+#: build/admin.js:17
+msgid "Admin email"
+msgstr ""
+
+#. translators: %s: email address.
+#: assets/admin/statuses/TestEmailModal.js:83
+#: build/admin.js:18
+#, js-format
+msgid "Test email sent to %s."
+msgstr ""
+
+#: assets/admin/statuses/TestEmailModal.js:95
+#: build/admin.js:18
+msgid "The test email could not be sent."
+msgstr ""
+
+#. translators: %s: status label.
+#: assets/admin/statuses/TestEmailModal.js:108
+#: build/admin.js:16
+#, js-format
+msgid "Test the “%s” emails"
+msgstr ""
+
+#. translators: %s: email address.
+#: assets/admin/statuses/TestEmailModal.js:121
+#: build/admin.js:17
+#, js-format
+msgid "The test goes to your address, %s. It uses your newest order, or a sample order if the store has none, and is sent even when the email is turned off."
+msgstr ""
+
+#: assets/admin/statuses/TestEmailModal.js:127
+#: build/admin.js:17
+msgid "Your user profile has no email address, so a test can’t be sent. Add one under Users > Profile."
+msgstr ""
+
+#: assets/admin/statuses/TestEmailModal.js:155
+#: build/admin.js:17
+msgid "Edit subject and heading"
+msgstr ""
+
+#. translators: %s: "Customer email" or "Admin email".
+#: assets/admin/statuses/TestEmailModal.js:171
+#: build/admin.js:19
+#, js-format
+msgid "Send test: %s"
+msgstr ""
+
+#: assets/admin/statuses/useStatuses.js:75
+#: build/admin.js:19
+msgid "The statuses could not be loaded."
+msgstr ""
+
+#: assets/admin/statuses/useStatuses.js:118
+#: build/admin.js:19
+msgid "Status added."
+msgstr ""
+
+#: assets/admin/statuses/useStatuses.js:139
+#: build/admin.js:19
+msgid "Status saved."
+msgstr ""
+
+#: assets/admin/statuses/useStatuses.js:169
+#: build/admin.js:19
+msgid "Status deleted."
+msgstr ""
+
+#. translators: %s: label of the status the orders move to.
+#: assets/admin/statuses/useStatuses.js:186
+#: build/admin.js:20
+#, js-format
+msgid "Orders are moving to %s in the background. The status is removed when they’re done."
+msgstr ""
+
+#: assets/admin/statuses/useStatuses.js:208
+#: build/admin.js:20
+msgid "The status could not be deleted."
+msgstr ""
+
+#: assets/admin/statuses/useStatuses.js:236
+#: build/admin.js:20
+msgid "The new order could not be saved."
+msgstr ""
+
+#: build/admin.js:1
+msgid "You have unsaved changes."
+msgstr ""
+
+#: build/admin.js:1
+msgid "All changes saved."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Discard changes"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Save changes"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Learn more about Pro"
+msgstr ""
+
+#: build/admin.js:19
+msgid "The settings could not be loaded."
+msgstr ""
+
+#: build/admin.js:19
+msgid "Settings saved."
+msgstr ""
+
+#: build/admin.js:19
+msgid "The settings could not be saved."
+msgstr ""

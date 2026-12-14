@@ -1,0 +1,25 @@
+{
+	"name": "custom-order-status-emails",
+	"version": "1.0.2",
+	"private": true,
+	"description": "GoodForge Custom Order Status and Emails for WooCommerce.",
+	"license": "GPL-2.0-or-later",
+	"engines": {
+		"node": ">=24.15"
+	},
+	"scripts": {
+		"build": "wp-scripts build",
+		"start": "wp-scripts start",
+		"lint:js": "wp-scripts lint-js assets tests/e2e webpack.config.js playwright.config.js eslint.config.cjs",
+		"env": "wp-env",
+		"env:test": "wp-env --config=.wp-env.test.json",
+		"test:php": "wp-env run cli --config=.wp-env.test.json --env-cwd=wp-content/plugins/custom-order-status-emails vendor/bin/phpunit",
+		"test:e2e": "WP_BASE_URL=http://localhost:8889 wp-scripts test-playwright"
+	},
+	"devDependencies": {
+		"@playwright/test": "^1.65.2",
+		"@wordpress/e2e-test-utils-playwright": "^3.4.0",
+		"@wordpress/env": "^12.3.0",
+		"@wordpress/scripts": "^37.3.0"
+	}
+}

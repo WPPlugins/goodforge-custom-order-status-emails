@@ -1,0 +1,96 @@
+{
+	"name": "goodforge/custom-order-status-emails",
+	"description": "GoodForge Custom Order Status and Emails for WooCommerce.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "GoodForge"
+		}
+	],
+	"repositories": [
+		{
+			"type": "vcs",
+			"url": "git@github.com:goodforge/foundation.git"
+		}
+	],
+	"require": {
+		"php": ">=8.1",
+		"goodforge/foundation": "^0.3"
+	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+		"php-stubs/woocommerce-stubs": "^11.3",
+		"phpcompatibility/php-compatibility": "^10.0@alpha",
+		"phpcompatibility/phpcompatibility-paragonie": "^2.0@alpha",
+		"phpcompatibility/phpcompatibility-wp": "^3.0@alpha",
+		"phpstan/phpstan": "^2.4",
+		"phpunit/phpunit": "^9.6",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"wp-coding-standards/wpcs": "^3.4",
+		"yoast/phpunit-polyfills": "^4.0"
+	},
+	"autoload": {
+		"psr-4": {
+			"GoodForge\\CustomOrderStatusEmails\\": "src/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"GoodForge\\CustomOrderStatusEmails\\Tests\\": "tests/"
+		}
+	},
+	"config": {
+		"platform": {
+			"php": "8.1.0"
+		},
+		"sort-packages": true,
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"extra": {
+		"strauss": {
+			"target_directory": "vendor-prefixed",
+			"namespace_prefix": "GoodForge\\CustomOrderStatusEmails\\Vendor\\",
+			"classmap_prefix": "GoodForge_CustomOrderStatusEmails_Vendor_",
+			"constant_prefix": "GOODFORGE_COSE_VENDOR_",
+			"packages": [
+				"goodforge/foundation"
+			],
+			"update_call_sites": false,
+			"delete_vendor_packages": false,
+			"include_modified_date": false,
+			"exclude_from_prefix": {
+				"packages": [
+					"woocommerce/action-scheduler",
+					"freemius/wordpress-sdk"
+				]
+			},
+			"exclude_from_copy": {
+				"file_patterns": [
+					"#goodforge/foundation/(?!src/)#"
+				]
+			}
+		}
+	},
+	"scripts": {
+		"strauss:fetch": "test -f bin/strauss.phar || (mkdir -p bin && curl -fsSL -o bin/strauss.phar https://github.com/BrianHenryIE/strauss/releases/download/0.32.0/strauss.phar)",
+		"strauss": [
+			"@strauss:fetch",
+			"@php bin/strauss.phar",
+			"@php vendor/goodforge/foundation/config/bin/replace-textdomain.php vendor-prefixed goodforge-custom-order-status-emails"
+		],
+		"post-install-cmd": [
+			"@strauss"
+		],
+		"post-update-cmd": [
+			"@strauss"
+		],
+		"foundation:link": "@php ../foundation/config/bin/link-foundation.php",
+		"lint": "phpcs",
+		"lint:fix": "phpcbf",
+		"analyse": "phpstan analyse --memory-limit=1G",
+		"test": "phpunit"
+	}
+}

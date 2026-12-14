@@ -1,0 +1,78 @@
+{
+    "packages": [
+        {
+            "name": "goodforge/foundation",
+            "version": "v0.3.1",
+            "version_normalized": "0.3.1.0",
+            "source": {
+                "type": "git",
+                "url": "git@github.com:goodforge/foundation.git",
+                "reference": "4e37e962d563436649f97b46a8b1b82247b00225"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/goodforge/foundation/zipball/4e37e962d563436649f97b46a8b1b82247b00225",
+                "reference": "4e37e962d563436649f97b46a8b1b82247b00225",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "require-dev": {
+                "brain/monkey": "^2.8",
+                "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+                "php-stubs/woocommerce-stubs": "^11.3",
+                "phpcompatibility/php-compatibility": "^10.0@alpha",
+                "phpcompatibility/phpcompatibility-paragonie": "^2.0@alpha",
+                "phpcompatibility/phpcompatibility-wp": "^3.0@alpha",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^10.5",
+                "szepeviktor/phpstan-wordpress": "^2.0",
+                "wp-coding-standards/wpcs": "^3.4"
+            },
+            "time": "2026-12-09T22:17:25+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "GoodForge\\CustomOrderStatusEmails\\Vendor\\GoodForge\\Foundation\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "GoodForge\\Foundation\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "lint": [
+                    "phpcs"
+                ],
+                "lint:fix": [
+                    "phpcbf"
+                ],
+                "analyse": [
+                    "phpstan analyse --memory-limit=1G"
+                ],
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "GoodForge"
+                }
+            ],
+            "description": "Shared bootstrap, service container, settings, admin shell and QA configuration for GoodForge WordPress plugins.",
+            "support": {
+                "source": "https://github.com/goodforge/foundation/tree/v0.3.1",
+                "issues": "https://github.com/goodforge/foundation/issues"
+            },
+            "install-path": "../goodforge/foundation"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}
