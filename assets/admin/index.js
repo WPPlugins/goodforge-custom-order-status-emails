@@ -2,7 +2,9 @@
  * WordPress dependencies
  */
 import { Card, CardBody, Spinner, ToggleControl } from '@wordpress/components';
+import domReady from '@wordpress/dom-ready';
 import { createRoot, useState } from '@wordpress/element';
+import { applyFilters } from '@wordpress/hooks';
 import { __, sprintf } from '@wordpress/i18n';
 
 /**
@@ -27,6 +29,11 @@ import useStatuses from './statuses/useStatuses';
 import './admin.scss';
 
 const MOUNT_ID = 'goodforge-cose-admin-root';
+
+/**
+ * JavaScript filter add-ons use to add tabs (`Api\Hooks::ADMIN_TABS`, docs/hooks.md).
+ */
+const TABS_FILTER = 'goodforge_cose_admin_tabs';
 
 const PRO_FEATURES = [
 	__(
@@ -167,8 +174,10 @@ function App( { config } ) {
 		},
 	];
 
+	const allTabs = withAddOnTabs( tabs, { config, orderStatuses } );
+
 	if ( ! config.isProActive ) {
-		tabs.push( {
+		allTabs.push( {
 			name: 'pro',
 			title: __( 'Pro', 'goodforge-custom-order-status-emails' ),
 			render: () => (
@@ -191,13 +200,49 @@ function App( { config } ) {
 				'Custom Order Status and Emails',
 				'goodforge-custom-order-status-emails'
 			) }
-			tabs={ tabs }
+			tabs={ allTabs }
 		/>
 	);
 }
 
-const root = document.getElementById( MOUNT_ID );
+/**
+ * Passes the tabs through the add-on filter and keeps only well-formed tabs.
+ *
+ * A tab needs a string `name` and `title` and a `render` function. The plugin's own tabs
+ * can't be removed or replaced, and the first tab with a name wins.
+ *
+ * @param {Array<Object>} tabs    The plugin's own tabs.
+ * @param {Object}        context Passed to filter callbacks: `config` and `orderStatuses`.
+ * @return {Array<Object>} The plugin's tabs, then the valid add-on tabs.
+ */
+function withAddOnTabs( tabs, context ) {
+	const filtered = applyFilters( TABS_FILTER, [ ...tabs ], context );
+	const result = [ ...tabs ];
 
-if ( root ) {
-	createRoot( root ).render( <App config={ readConfig( root ) } /> );
+	if ( ! Array.isArray( filtered ) ) {
+		return result;
+	}
+
+	for ( const tab of filtered ) {
+		const isValid =
+			tab &&
+			typeof tab.name === 'string' &&
+			typeof tab.title === 'string' &&
+			typeof tab.render === 'function';
+
+		if ( isValid && ! result.some( ( { name } ) => name === tab.name ) ) {
+			result.push( tab );
+		}
+	}
+
+	return result;
 }
+
+// On DOM ready, so add-on scripts enqueued after this one have added their filters.
+domReady( () => {
+	const root = document.getElementById( MOUNT_ID );
+
+	if ( root ) {
+		createRoot( root ).render( <App config={ readConfig( root ) } /> );
+	}
+} );

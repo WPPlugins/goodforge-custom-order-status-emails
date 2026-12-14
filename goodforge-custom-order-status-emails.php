@@ -3,7 +3,7 @@
  * Plugin Name:          GoodForge Custom Order Status and Emails for WooCommerce
  * Plugin URI:           https://plugins.aj-ua.com/custom-order-status-emails/
  * Description:          Create custom WooCommerce order statuses with colors, customer emails and automatic transitions. HPOS-ready, no code, no nags.
- * Version:              1.0.2
+ * Version:              1.1.0
  * Requires at least:    7.0
  * Requires PHP:         8.1
  * Requires Plugins:     woocommerce
@@ -28,7 +28,7 @@ declare(strict_types=1);
 defined( 'ABSPATH' ) || exit;
 
 define( 'GOODFORGE_COSE_FILE', __FILE__ );
-define( 'GOODFORGE_COSE_VERSION', '1.0.2' );
+define( 'GOODFORGE_COSE_VERSION', '1.1.0' );
 
 if ( version_compare( PHP_VERSION, '8.1', '<' ) ) {
 	/**

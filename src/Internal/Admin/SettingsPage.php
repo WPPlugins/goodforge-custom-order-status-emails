@@ -64,6 +64,25 @@ final class SettingsPage extends AdminPage implements Conditional {
 	}
 
 	/**
+	 * Enqueues the app on this page only, then lets add-ons enqueue their scripts for it.
+	 *
+	 * The app mounts on DOM ready, so add-on scripts that filter its tabs run first,
+	 * whatever their place in the page.
+	 *
+	 * @param string $hook_suffix Current admin page hook suffix.
+	 * @return void
+	 */
+	public function enqueue_assets( string $hook_suffix ): void {
+		parent::enqueue_assets( $hook_suffix );
+
+		if ( '' === $this->screen_id() || $hook_suffix !== $this->screen_id() ) {
+			return;
+		}
+
+		do_action( Hooks::ADMIN_ENQUEUE ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.DynamicHooknameFound -- Prefixed constant from Api\Hooks.
+	}
+
+	/**
 	 * {@inheritDoc}
 	 */
 	protected function config(): array {

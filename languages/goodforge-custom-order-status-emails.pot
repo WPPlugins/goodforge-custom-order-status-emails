@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-14T09:19:54+00:00\n"
-"Project-Id-Version: GoodForge Custom Order Status and Emails for WooCommerce 1.0.2\n"
+"POT-Creation-Date: 2026-12-14T10:45:06+00:00\n"
+"Project-Id-Version: GoodForge Custom Order Status and Emails for WooCommerce 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/goodforge-custom-order-status-emails\n"
 "X-Domain: goodforge-custom-order-status-emails\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -418,74 +418,74 @@ msgstr ""
 msgid "No"
 msgstr ""
 
-#: assets/admin/index.js:32
+#: assets/admin/index.js:39
 #: build/admin.js:19
 msgid "Conditional rules by payment method, shipping method, product category or order total"
 msgstr ""
 
-#: assets/admin/index.js:36
+#: assets/admin/index.js:43
 #: build/admin.js:19
 msgid "An order progress block for My Account and the thank-you page"
 msgstr ""
 
-#: assets/admin/index.js:40
+#: assets/admin/index.js:47
 #: build/admin.js:19
 msgid "Webhook notifications per status"
 msgstr ""
 
-#: assets/admin/index.js:44
+#: assets/admin/index.js:51
 #: build/admin.js:19
 msgid "Per-role permission to set each status"
 msgstr ""
 
-#: assets/admin/index.js:48
+#: assets/admin/index.js:55
 #: build/admin.js:19
 msgid "Automatic order exports on a schedule or when an order enters a status"
 msgstr ""
 
-#: assets/admin/index.js:71
+#: assets/admin/index.js:78
 #: build/admin.js:19
 msgid "Keep data when the plugin is deleted"
 msgstr ""
 
-#: assets/admin/index.js:75
+#: assets/admin/index.js:82
 #: build/admin.js:19
 msgid "When this is on, deleting the plugin leaves its settings and data in the database."
 msgstr ""
 
-#: assets/admin/index.js:113
+#: assets/admin/index.js:120
 #: build/admin.js:20
 msgid "Statuses"
 msgstr ""
 
-#: assets/admin/index.js:123
+#: assets/admin/index.js:130
 #: build/admin.js:20
 msgid "Test emails"
 msgstr ""
 
 #. translators: %s: status label.
-#: assets/admin/index.js:129
+#: assets/admin/index.js:136
 #: build/admin.js:21
 #, js-format
 msgid "Test emails of %s"
 msgstr ""
 
-#: assets/admin/index.js:154
+#: assets/admin/index.js:161
 #: build/admin.js:21
 msgid "General"
 msgstr ""
 
-#: assets/admin/index.js:173
+#: assets/admin/index.js:182
 #: build/admin.js:21
 msgid "Pro"
 msgstr ""
 
-#: assets/admin/index.js:176
+#: assets/admin/index.js:185
 #: build/admin.js:21
 msgid "Rules, customer progress tracking, webhooks and automatic order exports."
 msgstr ""
 
-#: assets/admin/index.js:190
+#: assets/admin/index.js:199
 #: build/admin.js:21
 msgid "Custom Order Status and Emails"
 msgstr ""

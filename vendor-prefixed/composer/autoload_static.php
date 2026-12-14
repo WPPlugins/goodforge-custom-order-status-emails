@@ -4,7 +4,7 @@
 
 namespace GoodForge\CustomOrderStatusEmails\Vendor\Composer\Autoload;
 
-class ComposerStaticInit2b692e7ab6e3bbc8098b51382b9700e2
+class ComposerStaticInit0c853b141da731239c8dde65fbb44496
 {
     public static $prefixLengthsPsr4 = array (
         'G' =>
@@ -62,9 +62,9 @@ class ComposerStaticInit2b692e7ab6e3bbc8098b51382b9700e2
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit2b692e7ab6e3bbc8098b51382b9700e2::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit2b692e7ab6e3bbc8098b51382b9700e2::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit2b692e7ab6e3bbc8098b51382b9700e2::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit0c853b141da731239c8dde65fbb44496::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit0c853b141da731239c8dde65fbb44496::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit0c853b141da731239c8dde65fbb44496::$classMap;
 
         }, null, ClassLoader::class);
     }

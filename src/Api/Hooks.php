@@ -43,4 +43,20 @@ final class Hooks {
 	 * Arguments: bool $apply (default true), WC_Order $order, string $from, string $to (unprefixed slugs).
 	 */
 	public const AUTO_TRANSITION = 'goodforge_cose_auto_transition';
+
+	/**
+	 * Action. Fires on the plugin's settings screen only, after its script is enqueued
+	 * (on `admin_enqueue_scripts`). Add-ons enqueue the scripts that add tabs here.
+	 *
+	 * No arguments. Since API 1.1.0.
+	 */
+	public const ADMIN_ENQUEUE = 'goodforge_cose_admin_enqueue';
+
+	/**
+	 * JavaScript filter (`@wordpress/hooks`), not a PHP hook. Filters the settings screen's tabs.
+	 *
+	 * Arguments: Array<{name: string, title: string, render: () => ReactNode}> $tabs,
+	 * {config: Object, orderStatuses: Object} $context. Since API 1.1.0.
+	 */
+	public const ADMIN_TABS = 'goodforge_cose_admin_tabs';
 }

@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 8.1
 WC requires at least: 10.0
 WC tested up to: 11.3
-Stable tag: 1.0.2
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -136,6 +136,9 @@ No. Stock changes per status and SMS notifications are not part of this plugin.
 6. A status email as your customer receives it, styled like your other store emails.
 
 == Changelog ==
+
+= 1.1.0 =
+* New: extension points on the settings screen, so add-ons can add their own tabs (the `goodforge_cose_admin_enqueue` action and the `goodforge_cose_admin_tabs` JavaScript filter, API 1.1.0).
 
 = 1.0.2 =
 * First public release.

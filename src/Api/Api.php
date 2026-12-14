@@ -20,8 +20,9 @@ final class Api {
 	/**
 	 * Version of this API (SemVer), independent of the plugin version.
 	 * 1.0.0 shipped with the free plugin's 1.0 release; from here, SemVer rules apply.
+	 * 1.1.0: the `goodforge_cose_admin_enqueue` action and the `goodforge_cose_admin_tabs` JavaScript filter.
 	 */
-	public const VERSION = '1.0.0';
+	public const VERSION = '1.1.0';
 
 	/**
 	 * Creates the API.

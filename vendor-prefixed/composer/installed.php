@@ -2,9 +2,9 @@
   'root' => 
   array (
     'name' => 'goodforge/custom-order-status-emails',
-    'pretty_version' => 'v1.0.2',
-    'version' => '1.0.2.0',
-    'reference' => 'e0bf94fdf7f63a4f66af33dd66efae29b0327c39',
+    'pretty_version' => 'v1.1.0',
+    'version' => '1.1.0.0',
+    'reference' => '61fc294cb6d204a990a334bb3a0ebf54e3135a10',
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
